@@ -1,0 +1,339 @@
+{
+  "tool": "alert-archaeology 0.1.0",
+  "tool_generated_at": "2026-12-02T14:35:43Z",
+  "input_files": 122,
+  "files_not_read": [
+    {
+      "file": "dist/rules/zookeeper/cloudflare-kafka-zookeeper-exporter.yml",
+      "reason": "no alert definitions recognised; is this the right input type (Prometheus rules)?"
+    }
+  ],
+  "rules_parsed": 1233,
+  "rules_failed_to_parse": 0,
+  "service_directories": 104,
+  "severity": {
+    "critical": 470,
+    "high": 0,
+    "medium": 726,
+    "low": 0,
+    "info": 37,
+    "unknown": 0
+  },
+  "tool_summary_flags": {
+    "NO_OWNER": 1233,
+    "OTEL_METRIC": 61,
+    "LABEL_RENAME": 305,
+    "UNIT": 163,
+    "NO_DATA": 330,
+    "SCHEDULE": 0,
+    "MAGIC_THRESHOLD": 14,
+    "DUPLICATE": 277,
+    "STALE": 0,
+    "DISABLED": 0
+  },
+  "suggestions": {
+    "keep": 0,
+    "fix": 1220,
+    "drop": 13
+  },
+  "otel_naming_any": {
+    "n": 326,
+    "pct": 26.4,
+    "definition": "OTEL_METRIC or LABEL_RENAME flag"
+  },
+  "otel_metric_name": {
+    "n": 61,
+    "pct": 4.9,
+    "exporter_dirs": [
+      "cert-manager",
+      "clickhouse",
+      "docker-containers",
+      "etcd",
+      "gitlab-ci",
+      "grafana-mimir",
+      "hadoop",
+      "host-and-hardware",
+      "jvm",
+      "kubernetes",
+      "nats",
+      "nvidia-gpu",
+      "openstack",
+      "opentelemetry-collector",
+      "prometheus-self-monitoring",
+      "snmp",
+      "thanos"
+    ]
+  },
+  "label_rename": {
+    "n": 305,
+    "pct": 24.7
+  },
+  "label_rename_excluding_instance_only": {
+    "n": 243,
+    "pct": 19.7
+  },
+  "top_metrics_flagged": [
+    {
+      "metric": "up",
+      "otel": "(no equivalent)",
+      "rules": 27
+    },
+    {
+      "metric": "node_cpu_seconds_total",
+      "otel": "system.cpu.time or system.cpu.utilization",
+      "rules": 6
+    },
+    {
+      "metric": "http_requests_total",
+      "otel": "http.server.request.duration (histogram count)",
+      "rules": 4
+    },
+    {
+      "metric": "http_request_duration_seconds_bucket",
+      "otel": "http.server.request.duration",
+      "rules": 4
+    },
+    {
+      "metric": "container_cpu_usage_seconds_total",
+      "otel": "container.cpu.time",
+      "rules": 3
+    },
+    {
+      "metric": "http_request_duration_seconds_count",
+      "otel": "http.server.request.duration",
+      "rules": 3
+    },
+    {
+      "metric": "container_memory_working_set_bytes",
+      "otel": "container.memory.working_set",
+      "rules": 2
+    },
+    {
+      "metric": "node_memory_MemTotal_bytes",
+      "otel": "system.memory.usage or system.memory.utilization",
+      "rules": 2
+    },
+    {
+      "metric": "node_filesystem_avail_bytes",
+      "otel": "system.filesystem.usage or system.filesystem.utilization",
+      "rules": 2
+    },
+    {
+      "metric": "node_boot_time_seconds",
+      "otel": "system.uptime",
+      "rules": 2
+    }
+  ],
+  "distinct_metrics_flagged": 24,
+  "label_renames": [
+    {
+      "label": "job",
+      "otel": "service.name",
+      "rules": 170
+    },
+    {
+      "label": "instance",
+      "otel": "service.instance.id or host.name",
+      "rules": 131
+    },
+    {
+      "label": "pod",
+      "otel": "k8s.pod.name",
+      "rules": 37
+    },
+    {
+      "label": "namespace",
+      "otel": "k8s.namespace.name",
+      "rules": 34
+    },
+    {
+      "label": "server",
+      "otel": "host.name",
+      "rules": 11
+    },
+    {
+      "label": "container",
+      "otel": "k8s.container.name",
+      "rules": 9
+    },
+    {
+      "label": "cluster",
+      "otel": "k8s.cluster.name",
+      "rules": 8
+    },
+    {
+      "label": "zone",
+      "otel": "cloud.availability_zone",
+      "rules": 6
+    },
+    {
+      "label": "node",
+      "otel": "k8s.node.name or host.name",
+      "rules": 6
+    },
+    {
+      "label": "service",
+      "otel": "service.name",
+      "rules": 4
+    },
+    {
+      "label": "host",
+      "otel": "host.name",
+      "rules": 2
+    },
+    {
+      "label": "env",
+      "otel": "deployment.environment",
+      "rules": 1
+    },
+    {
+      "label": "version",
+      "otel": "service.version",
+      "rules": 1
+    }
+  ],
+  "unit_trap": {
+    "n": 163,
+    "pct": 13.2,
+    "kinds": {
+      "in-query conversion *100": 150,
+      "in-query conversion *1024": 4,
+      "in-query conversion /100": 4,
+      "in-query conversion /1000": 2,
+      "in-query conversion *1000": 2,
+      "percent threshold vs OTel 0-1 utilization": 2,
+      "in-query conversion /1024": 1
+    }
+  },
+  "no_owner_flag": {
+    "n": 1233,
+    "pct": 100.0
+  },
+  "no_owner_label": {
+    "n": 1233,
+    "pct": 100.0
+  },
+  "threshold_present": {
+    "n": 1191,
+    "pct": 96.6
+  },
+  "threshold_reason_annotations_in_corpus": 0,
+  "threshold_without_recorded_reason": {
+    "n": 1191,
+    "pct": 96.6
+  },
+  "rules_with_yaml_comment_block_directly_above": {
+    "n": 520,
+    "pct": 42.2
+  },
+  "rules_whose_comment_mentions_threshold_default_adjust_tune_baseline": {
+    "n": 356,
+    "pct": 28.9
+  },
+  "magic_threshold": {
+    "n": 14,
+    "pct": 1.1
+  },
+  "no_data": {
+    "n": 330,
+    "pct": 26.8,
+    "silent_with_changing_names_fix": 314,
+    "alerts_on_absence_info": 16
+  },
+  "duplicate": {
+    "n": 277,
+    "pct": 22.5,
+    "groups": 112,
+    "exact": 26,
+    "near": 253,
+    "groups_whose_members_differ_in_threshold_or_severity": 73
+  },
+  "schedule": 0,
+  "stale": 0,
+  "disabled": 0,
+  "any_breaking_flag_metric_label_unit": {
+    "n": 430,
+    "pct": 34.9
+  },
+  "any_migration_flag_excluding_owner": {
+    "n": 585,
+    "pct": 47.4
+  },
+  "only_no_owner_flag": 648,
+  "no_metric_in_tool_map": {
+    "n": 1172,
+    "pct": 95.1
+  },
+  "node_exporter_rules": {
+    "n": 43,
+    "flagged_otel_metric": 18
+  },
+  "rules_with_job_value_selector": 66,
+  "rules_using_up": 27,
+  "rules_using_absent": 16,
+  "rules_using_absent_up": 12,
+  "known_issue_uppercase_promql_keywords": {
+    "rules": 15,
+    "names": [
+      "ContainerHighMemoryUsage",
+      "ContainerLowMemoryUsage",
+      "ContainerVolumeUsage",
+      "EtcdHighNumberOfFailedGrpcRequestsCritical",
+      "EtcdHighNumberOfFailedHttpRequestsCritical",
+      "EtcdHighNumberOfFailedGrpcRequestsWarning",
+      "EtcdHighNumberOfFailedHttpRequestsWarning",
+      "HostOutOfInodes",
+      "KubernetesApiServerLatency",
+      "MysqlSlaveIoThreadNotRunning",
+      "MysqlSlaveSqlThreadNotRunning",
+      "MysqlSlaveReplicationLag",
+      "PostgresqlConfigurationChanged",
+      "RabbitmqTooManyReadyMessages",
+      "RabbitmqTooManyUnackMessages"
+    ]
+  },
+  "known_issue_threshold_from_guard_clause": {
+    "rules": 39,
+    "names": [
+      "CiliumClustermeshRemoteClusterNotReady",
+      "CiliumKvstoremeshRemoteClusterNotReady",
+      "CortexStore-gatewayBucketSyncFailure",
+      "MimirCompactorNotRunningCompaction",
+      "MimirIngesterReachingSeriesLimitCritical",
+      "MimirIngesterReachingTenantsLimitCritical",
+      "MimirIngesterReachingSeriesLimitWarning",
+      "MimirIngesterReachingTenantsLimitWarning",
+      "MimirDistributorInflightRequestsHigh",
+      "MimirStoreGatewayHasNotSyncedBucket",
+      "MimirCompactorNotCleaningUpBlocks",
+      "MimirCompactorHasNotUploadedBlocks",
+      "HostOutOfInodes",
+      "HostUnusualNetworkThroughputIn",
+      "HostUnusualNetworkThroughputOut",
+      "HostSwapIsFillingUp",
+      "HostClockNotSynchronising",
+      "HostNetworkReceiveErrors",
+      "HostNetworkTransmitErrors",
+      "HostConntrackLimit",
+      "KubernetesCronjobTooLong",
+      "KubernetesJobNotStarting",
+      "KubernetesHpaScaleInability",
+      "KubernetesDaemonsetRolloutStuck",
+      "KubernetesClientCertificateExpiresSoon",
+      "KubernetesClientCertificateExpiresNextWeek",
+      "LonghornNodeDown",
+      "MongodbReplicaSetPrimaryChanged",
+      "PrometheusTargetMissingWithWarmupTime",
+      "ThanosCompactorHighCompactionFailures",
+      "ThanosCompactBucketHighOperationFailures",
+      "ThanosQueryGrpcServerErrorRate",
+      "ThanosRuleHighRuleEvaluationFailures",
+      "ThanosRuleGrpcErrorRate",
+      "ThanosRuleQueryHighDNSFailures",
+      "ThanosRuleAlertmanagerHighDNSFailures",
+      "ThanosStoreGrpcErrorRate",
+      "ThanosStoreBucketHighOperationFailures",
+      "WireguardNoTrafficOnPeer"
+    ]
+  }
+}
